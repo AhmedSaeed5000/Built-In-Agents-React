@@ -463,8 +463,9 @@
       ],
       "links": [
         {
-          "clip": null,
-          "loom": null
+          "clip": "BIA-react-23-StandardCatalog-PulseIndicator",
+          "loom": null,
+          "filmed": "2026-12-14"
         }
       ]
     },
@@ -485,8 +486,9 @@
       ],
       "links": [
         {
-          "clip": null,
-          "loom": null
+          "clip": "BIA-react-23-StandardCatalog-FlashcardFlip",
+          "loom": null,
+          "filmed": "2026-12-14"
         }
       ]
     },
@@ -507,8 +509,9 @@
       ],
       "links": [
         {
-          "clip": null,
-          "loom": null
+          "clip": "BIA-react-23-StandardCatalog-Popover",
+          "loom": null,
+          "filmed": "2026-12-14"
         }
       ]
     },
@@ -529,8 +532,9 @@
       ],
       "links": [
         {
-          "clip": null,
-          "loom": null
+          "clip": "BIA-react-23-StandardCatalog-Modal",
+          "loom": null,
+          "filmed": "2026-12-14"
         }
       ]
     },
@@ -551,8 +555,9 @@
       ],
       "links": [
         {
-          "clip": null,
-          "loom": null
+          "clip": "BIA-react-23-StandardCatalog-LinkCard",
+          "loom": null,
+          "filmed": "2026-12-14"
         }
       ]
     },
@@ -573,8 +578,9 @@
       ],
       "links": [
         {
-          "clip": null,
-          "loom": null
+          "clip": "BIA-react-23-StandardCatalog-Citation",
+          "loom": null,
+          "filmed": "2026-12-14"
         }
       ]
     },
@@ -595,8 +601,9 @@
       ],
       "links": [
         {
-          "clip": null,
-          "loom": null
+          "clip": "BIA-react-23-StandardCatalog-FollowUp",
+          "loom": null,
+          "filmed": "2026-12-14"
         }
       ]
     },
@@ -617,8 +624,9 @@
       ],
       "links": [
         {
-          "clip": null,
-          "loom": null
+          "clip": "BIA-react-23-StandardCatalog-EntityCard",
+          "loom": null,
+          "filmed": "2026-12-14"
         }
       ]
     },
@@ -639,8 +647,9 @@
       ],
       "links": [
         {
-          "clip": null,
-          "loom": null
+          "clip": "BIA-react-23-StandardCatalog-ImageGrid",
+          "loom": null,
+          "filmed": "2026-12-14"
         }
       ]
     },
