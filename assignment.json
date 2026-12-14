@@ -569,7 +569,8 @@
       "notes": [
         "2026-12-14: added (Layout, 10 of the 59 component sub-pages). The page has no code (description, live preview, Props table): the agent is asked to draw Carousel through the Standard catalog page's standardUI line. No .md export, so the drift check cannot read it.",
         "2026-12-14: doc Props vs installed standardUI: visibleItems and snapAlign are on the page and in the package schema (carouselSchema), but no renderer in react-core 1.92.0 reads them: setting either has no visible effect (CarouselItem/CarouselMediaItem hard-code scroll-snap-align start). Minor note; the carousel itself works.",
-        "2026-12-14: local probe passes 2/2 on CopilotKit 1.92.0 (the agent draws the component inline in the chat)."
+        "2026-12-14: local probe passes 2/2 on CopilotKit 1.92.0 (the agent draws the component inline in the chat).",
+        "2026-12-14: prompt changed to CarouselItem cards (the page's first preview sample) instead of CarouselMediaItem images from picsum.photos, which did not show in the CI clip. The take scrolls the row once (the arrows only appear after a scroll, FINDINGS.md minor note), then clicks Next/Previous. Local probe 2/2 pass."
       ],
       "links": []
     },
@@ -623,7 +624,8 @@
       "findings": [],
       "notes": [
         "2026-12-14: added (Layout, 10 of the 59 component sub-pages). The page has no code (description, live preview, Props table): the agent is asked to draw Tabs through the Standard catalog page's standardUI line. No .md export, so the drift check cannot read it.",
-        "2026-12-14: local probe passes 2/2 on CopilotKit 1.92.0 (the agent draws the component inline in the chat)."
+        "2026-12-14: local probe passes 2/2 on CopilotKit 1.92.0 (the agent draws the component inline in the chat).",
+        "2026-12-14: the take now clicks through every drawn tab and back to the first (the first clip only showed the tabs). Local probe 2/2 pass."
       ],
       "links": []
     },

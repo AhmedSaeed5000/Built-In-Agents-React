@@ -9,6 +9,8 @@ import { type Page } from 'playwright';
 import { waitForPageReady } from '../core/page-ready';
 import {
   runA2uiDynamicAction,
+  runCatalogCarouselAction,
+  runCatalogTabsAction,
   runGenuiAction,
   runHeadlessThreadsAction,
   runKeyboardSendAction,
@@ -41,6 +43,9 @@ export const ACTION_MAP: Record<string, PageActionHandler> = {
   'custom-look-and-feel-slots': runKeyboardSendAction,
   'prebuilt-components-copilot-threads-drawer': runThreadsDrawerAction,
   'headless-threads': runHeadlessThreadsAction,
+  // Standard catalog sub-pages: the standard take, then clicks inside the drawn component.
+  'generative-ui-components-standard-catalog-tabs': runCatalogTabsAction,
+  'generative-ui-components-standard-catalog-carousel': runCatalogCarouselAction,
 };
 
 export async function executePageAction(

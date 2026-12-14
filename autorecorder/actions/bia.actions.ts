@@ -828,3 +828,59 @@ export const runVoiceMicAction: PageActionHandler = async (page, _config, _root,
   if (!reply) ctx.fail(`No reply to the transcribed prompt "${text}".`);
   await glideTo(page, page.locator(assistant).last(), 2500);
 };
+
+// ---------------------------------------------------------------------------------------------
+// Standard catalog component sub-pages whose component only shows working when used: the standard
+// take (prompt, drawn component as the reply), then clicks inside the drawn chat surface only (the
+// prompt bubble names the same tab titles, so page-wide text matching would hit it).
+// ---------------------------------------------------------------------------------------------
+const CHAT_SURFACE = '[data-generative-ui-chat-surface]';
+
+/** Tabs: open every tab in turn, then go back to the first. */
+export const runCatalogTabsAction: PageActionHandler = async (page, config, root, ctx) => {
+  await runStandardAction(page, config, root, ctx);
+  const tabs = page.locator(`${CHAT_SURFACE} [role="tab"]`);
+  const n = await tabs.count();
+  if (n < 2) {
+    ctx.fail('The drawn Tabs have no tabs to click.');
+    return;
+  }
+  for (let i = 1; i < n; i++) {
+    await glideClick(page, tabs.nth(i));
+    await sleep(2500);
+  }
+  await glideClick(page, tabs.first());
+  await sleep(2000);
+};
+
+/**
+ * Carousel: the drawn carousel shows no arrows at first (CopilotKit 1.92.0 checks for overflow only on
+ * mount and on scroll, and a chat surface streams its slides in after mount; FINDINGS.md minor note).
+ * So, like a reader: scroll the row once with the wheel, then step with the Next arrow to the end
+ * (at most 4 steps) and back once with Previous.
+ */
+export const runCatalogCarouselAction: PageActionHandler = async (page, config, root, ctx) => {
+  await runStandardAction(page, config, root, ctx);
+  const row = page.locator(`${CHAT_SURFACE} [data-a2ui-carousel]`).last();
+  const next = page.locator(`${CHAT_SURFACE} [data-a2ui-carousel-arrow="next"]`).last();
+  const prev = page.locator(`${CHAT_SURFACE} [data-a2ui-carousel-arrow="prev"]`).last();
+  if (!(await row.isVisible().catch(() => false))) {
+    ctx.fail('No drawn Carousel in the chat.');
+    return;
+  }
+  await glideTo(page, row, 900);
+  await page.mouse.wheel(240, 0);
+  await sleep(1800);
+  if (!(await next.isEnabled().catch(() => false))) {
+    ctx.fail('The drawn Carousel has nothing to scroll (no enabled Next arrow after a scroll).');
+    return;
+  }
+  for (let i = 0; i < 4 && (await next.isEnabled().catch(() => false)); i++) {
+    await glideClick(page, next);
+    await sleep(1800);
+  }
+  if (await prev.isEnabled().catch(() => false)) {
+    await glideClick(page, prev);
+    await sleep(1800);
+  }
+};

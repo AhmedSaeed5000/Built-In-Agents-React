@@ -29,7 +29,7 @@ export const COMPONENT_PROMPTS: Record<string, string[]> = {
     "Show a Flow with 3 columns and gap 2 of four FlowItems with background 'surface-secondary', each holding a Text: 'Wide' with span 2, then 'One', 'Two' and 'Three'",
   ],
   carousel: [
-    "Show a Carousel labelled 'Places' with 5 CarouselMediaItem slides, each with a short Caption, using these images: https://picsum.photos/seed/c1/400/300, https://picsum.photos/seed/c2/400/300, https://picsum.photos/seed/c3/400/300, https://picsum.photos/seed/c4/400/300, https://picsum.photos/seed/c5/400/300",
+    "Show a Carousel labelled 'Plans' with 5 CarouselItems of width 280, each holding a Card with a Title and a Text: Free $0/mo, Starter $9/mo, Pro $29/mo, Team $79/mo, Enterprise 'Contact us'",
   ],
   spacer: [
     "Show a Column with a Text 'Above the spacer', then a Spacer with minSize 12, then a Text 'Below the spacer'",

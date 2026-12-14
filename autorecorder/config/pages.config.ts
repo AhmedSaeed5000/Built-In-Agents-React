@@ -996,8 +996,8 @@ export const PAGES = definePages([
     startLine: 27,
     endLine: 34,
     extraTabs: [{"filePath": "frontend/src/app/generative-ui/components/standard-catalog/_gallery/component-prompts.ts", "startLine": 31, "endLine": 33}, {"filePath": "frontend/src/app/generative-ui/components/standard-catalog/_gallery/samples.ts", "startLine": 335, "endLine": 416}],
-    prompt: "Show a Carousel labelled 'Places' with 5 CarouselMediaItem slides, each with a short Caption, using these images: https://picsum.photos/seed/c1/400/300, https://picsum.photos/seed/c2/400/300, https://picsum.photos/seed/c3/400/300, https://picsum.photos/seed/c4/400/300, https://picsum.photos/seed/c5/400/300",
-    prompts: ["Show a Carousel labelled 'Places' with 5 CarouselMediaItem slides, each with a short Caption, using these images: https://picsum.photos/seed/c1/400/300, https://picsum.photos/seed/c2/400/300, https://picsum.photos/seed/c3/400/300, https://picsum.photos/seed/c4/400/300, https://picsum.photos/seed/c5/400/300"],
+    prompt: "Show a Carousel labelled 'Plans' with 5 CarouselItems of width 280, each holding a Card with a Title and a Text: Free $0/mo, Starter $9/mo, Pro $29/mo, Team $79/mo, Enterprise 'Contact us'",
+    prompts: ["Show a Carousel labelled 'Plans' with 5 CarouselItems of width 280, each holding a Card with a Title and a Text: Free $0/mo, Starter $9/mo, Pro $29/mo, Team $79/mo, Enterprise 'Contact us'"],
     waitAfterPromptMs: 3000,
     // The page's answer is the drawn component (an inline chat surface), with no chat text.
     demo: { render: { selector: '[data-generative-ui-chat-surface]', timeoutMs: 90000, beatMs: 2500, isReply: true, required: "The agent never drew the component in the chat." } },
