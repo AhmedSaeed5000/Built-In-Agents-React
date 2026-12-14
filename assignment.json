@@ -455,11 +455,11 @@
       "docPath": "generative-ui/components/standard-catalog/pulse-indicator",
       "reachable": "sidebar",
       "reachableVia": "Sidebar: Generative UI › Declarative › Components and surfaces › Standard catalog › Feedback and overlay",
-      "status": "–",
-      "probed": false,
+      "status": "✅",
       "findings": [],
       "notes": [
-        "2026-12-14: added (Part 6 of the 59 component sub-pages). The page has no code (description, live preview, Props table): the agent is asked to draw PulseIndicator through the Standard catalog page's standardUI line. No .md export, so the drift check cannot read it."
+        "2026-12-14: added (Part 6 of the 59 component sub-pages). The page has no code (description, live preview, Props table): the agent is asked to draw PulseIndicator through the Standard catalog page's standardUI line. No .md export, so the drift check cannot read it.",
+        "2026-12-14: CI probe passes on CopilotKit 1.92.0 (the agent draws the component inline in the chat). Recorder fixes the same day: inline chat surfaces and text-free components now count as a reply."
       ],
       "links": [
         {
@@ -477,11 +477,11 @@
       "docPath": "generative-ui/components/standard-catalog/flashcard-flip",
       "reachable": "sidebar",
       "reachableVia": "Sidebar: Generative UI › Declarative › Components and surfaces › Standard catalog › Feedback and overlay",
-      "status": "–",
-      "probed": false,
+      "status": "✅",
       "findings": [],
       "notes": [
-        "2026-12-14: added (Part 6 of the 59 component sub-pages). The page has no code (description, live preview, Props table): the agent is asked to draw FlashcardFlip through the Standard catalog page's standardUI line. No .md export, so the drift check cannot read it."
+        "2026-12-14: added (Part 6 of the 59 component sub-pages). The page has no code (description, live preview, Props table): the agent is asked to draw FlashcardFlip through the Standard catalog page's standardUI line. No .md export, so the drift check cannot read it.",
+        "2026-12-14: CI probe passes on CopilotKit 1.92.0 (the agent draws the component inline in the chat). Recorder fixes the same day: inline chat surfaces and text-free components now count as a reply."
       ],
       "links": [
         {
@@ -499,11 +499,11 @@
       "docPath": "generative-ui/components/standard-catalog/popover",
       "reachable": "sidebar",
       "reachableVia": "Sidebar: Generative UI › Declarative › Components and surfaces › Standard catalog › Feedback and overlay",
-      "status": "–",
-      "probed": false,
+      "status": "✅",
       "findings": [],
       "notes": [
-        "2026-12-14: added (Part 6 of the 59 component sub-pages). The page has no code (description, live preview, Props table): the agent is asked to draw Popover through the Standard catalog page's standardUI line. No .md export, so the drift check cannot read it."
+        "2026-12-14: added (Part 6 of the 59 component sub-pages). The page has no code (description, live preview, Props table): the agent is asked to draw Popover through the Standard catalog page's standardUI line. No .md export, so the drift check cannot read it.",
+        "2026-12-14: CI probe passes on CopilotKit 1.92.0 (the agent draws the component inline in the chat). Recorder fixes the same day: inline chat surfaces and text-free components now count as a reply."
       ],
       "links": [
         {
@@ -521,11 +521,11 @@
       "docPath": "generative-ui/components/standard-catalog/modal",
       "reachable": "sidebar",
       "reachableVia": "Sidebar: Generative UI › Declarative › Components and surfaces › Standard catalog › Feedback and overlay",
-      "status": "–",
-      "probed": false,
+      "status": "✅",
       "findings": [],
       "notes": [
-        "2026-12-14: added (Part 6 of the 59 component sub-pages). The page has no code (description, live preview, Props table): the agent is asked to draw Modal through the Standard catalog page's standardUI line. No .md export, so the drift check cannot read it."
+        "2026-12-14: added (Part 6 of the 59 component sub-pages). The page has no code (description, live preview, Props table): the agent is asked to draw Modal through the Standard catalog page's standardUI line. No .md export, so the drift check cannot read it.",
+        "2026-12-14: CI probe passes on CopilotKit 1.92.0 (the agent draws the component inline in the chat). Recorder fixes the same day: inline chat surfaces and text-free components now count as a reply."
       ],
       "links": [
         {
@@ -543,11 +543,11 @@
       "docPath": "generative-ui/components/standard-catalog/link-card",
       "reachable": "sidebar",
       "reachableVia": "Sidebar: Generative UI › Declarative › Components and surfaces › Standard catalog › Composites",
-      "status": "–",
-      "probed": false,
+      "status": "✅",
       "findings": [],
       "notes": [
-        "2026-12-14: added (Part 6 of the 59 component sub-pages). The page has no code (description, live preview, Props table): the agent is asked to draw LinkCard through the Standard catalog page's standardUI line. No .md export, so the drift check cannot read it."
+        "2026-12-14: added (Part 6 of the 59 component sub-pages). The page has no code (description, live preview, Props table): the agent is asked to draw LinkCard through the Standard catalog page's standardUI line. No .md export, so the drift check cannot read it.",
+        "2026-12-14: CI probe passes on CopilotKit 1.92.0 (the agent draws the component inline in the chat). Recorder fixes the same day: inline chat surfaces and text-free components now count as a reply."
       ],
       "links": [
         {
@@ -565,11 +565,11 @@
       "docPath": "generative-ui/components/standard-catalog/citation",
       "reachable": "sidebar",
       "reachableVia": "Sidebar: Generative UI › Declarative › Components and surfaces › Standard catalog › Composites",
-      "status": "–",
-      "probed": false,
+      "status": "✅",
       "findings": [],
       "notes": [
-        "2026-12-14: added (Part 6 of the 59 component sub-pages). The page has no code (description, live preview, Props table): the agent is asked to draw Citation through the Standard catalog page's standardUI line. No .md export, so the drift check cannot read it."
+        "2026-12-14: added (Part 6 of the 59 component sub-pages). The page has no code (description, live preview, Props table): the agent is asked to draw Citation through the Standard catalog page's standardUI line. No .md export, so the drift check cannot read it.",
+        "2026-12-14: CI probe passes on CopilotKit 1.92.0 (the agent draws the component inline in the chat). Recorder fixes the same day: inline chat surfaces and text-free components now count as a reply."
       ],
       "links": [
         {
@@ -587,11 +587,11 @@
       "docPath": "generative-ui/components/standard-catalog/follow-up",
       "reachable": "sidebar",
       "reachableVia": "Sidebar: Generative UI › Declarative › Components and surfaces › Standard catalog › Composites",
-      "status": "–",
-      "probed": false,
+      "status": "✅",
       "findings": [],
       "notes": [
-        "2026-12-14: added (Part 6 of the 59 component sub-pages). The page has no code (description, live preview, Props table): the agent is asked to draw FollowUp through the Standard catalog page's standardUI line. No .md export, so the drift check cannot read it."
+        "2026-12-14: added (Part 6 of the 59 component sub-pages). The page has no code (description, live preview, Props table): the agent is asked to draw FollowUp through the Standard catalog page's standardUI line. No .md export, so the drift check cannot read it.",
+        "2026-12-14: CI probe passes on CopilotKit 1.92.0 (the agent draws the component inline in the chat). Recorder fixes the same day: inline chat surfaces and text-free components now count as a reply."
       ],
       "links": [
         {
@@ -609,11 +609,11 @@
       "docPath": "generative-ui/components/standard-catalog/entity-card",
       "reachable": "sidebar",
       "reachableVia": "Sidebar: Generative UI › Declarative › Components and surfaces › Standard catalog › Composites",
-      "status": "–",
-      "probed": false,
+      "status": "✅",
       "findings": [],
       "notes": [
-        "2026-12-14: added (Part 6 of the 59 component sub-pages). The page has no code (description, live preview, Props table): the agent is asked to draw EntityCard through the Standard catalog page's standardUI line. No .md export, so the drift check cannot read it."
+        "2026-12-14: added (Part 6 of the 59 component sub-pages). The page has no code (description, live preview, Props table): the agent is asked to draw EntityCard through the Standard catalog page's standardUI line. No .md export, so the drift check cannot read it.",
+        "2026-12-14: CI probe passes on CopilotKit 1.92.0 (the agent draws the component inline in the chat). Recorder fixes the same day: inline chat surfaces and text-free components now count as a reply."
       ],
       "links": [
         {
@@ -631,11 +631,11 @@
       "docPath": "generative-ui/components/standard-catalog/image-grid",
       "reachable": "sidebar",
       "reachableVia": "Sidebar: Generative UI › Declarative › Components and surfaces › Standard catalog › Composites",
-      "status": "–",
-      "probed": false,
+      "status": "✅",
       "findings": [],
       "notes": [
-        "2026-12-14: added (Part 6 of the 59 component sub-pages). The page has no code (description, live preview, Props table): the agent is asked to draw ImageGrid through the Standard catalog page's standardUI line. No .md export, so the drift check cannot read it."
+        "2026-12-14: added (Part 6 of the 59 component sub-pages). The page has no code (description, live preview, Props table): the agent is asked to draw ImageGrid through the Standard catalog page's standardUI line. No .md export, so the drift check cannot read it.",
+        "2026-12-14: CI probe passes on CopilotKit 1.92.0 (the agent draws the component inline in the chat). Recorder fixes the same day: inline chat surfaces and text-free components now count as a reply."
       ],
       "links": [
         {
