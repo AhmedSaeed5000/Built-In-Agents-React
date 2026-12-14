@@ -727,6 +727,8 @@ export const PAGES = definePages([
     prompt: "Show a PulseIndicator labelled 'Live' to show the stream is live",
     prompts: ["Show a PulseIndicator labelled 'Live' to show the stream is live"],
     waitAfterPromptMs: 3000,
+    // The page's answer is the drawn component (an inline chat surface), with no chat text.
+    demo: { render: { selector: '[data-generative-ui-chat-surface]', timeoutMs: 90000, beatMs: 2500, isReply: true, required: "The agent never drew the component in the chat." } },
     timeouts: SLOW,
   },
   {
@@ -743,6 +745,8 @@ export const PAGES = definePages([
     prompt: "Make a FlashcardFlip flashcard: front 'Capital of France?', back 'Paris', hint 'Tap to flip'",
     prompts: ["Make a FlashcardFlip flashcard: front 'Capital of France?', back 'Paris', hint 'Tap to flip'"],
     waitAfterPromptMs: 3000,
+    // The page's answer is the drawn component (an inline chat surface), with no chat text.
+    demo: { render: { selector: '[data-generative-ui-chat-surface]', timeoutMs: 90000, beatMs: 2500, isReply: true, required: "The agent never drew the component in the chat." } },
     timeouts: SLOW,
   },
   {
@@ -759,6 +763,8 @@ export const PAGES = definePages([
     prompt: "Show a Popover whose trigger text is 'What is A2UI?' and whose content explains A2UI in one sentence",
     prompts: ["Show a Popover whose trigger text is 'What is A2UI?' and whose content explains A2UI in one sentence"],
     waitAfterPromptMs: 3000,
+    // The page's answer is the drawn component (an inline chat surface), with no chat text.
+    demo: { render: { selector: '[data-generative-ui-chat-surface]', timeoutMs: 90000, beatMs: 2500, isReply: true, required: "The agent never drew the component in the chat." } },
     timeouts: SLOW,
   },
   {
@@ -775,6 +781,8 @@ export const PAGES = definePages([
     prompt: "Show a Modal titled 'Terms' with an 'Open terms' button as the trigger and a short paragraph of terms as the content",
     prompts: ["Show a Modal titled 'Terms' with an 'Open terms' button as the trigger and a short paragraph of terms as the content"],
     waitAfterPromptMs: 3000,
+    // The page's answer is the drawn component (an inline chat surface), with no chat text.
+    demo: { render: { selector: '[data-generative-ui-chat-surface]', timeoutMs: 90000, beatMs: 2500, isReply: true, required: "The agent never drew the component in the chat." } },
     timeouts: SLOW,
   },
   {
@@ -791,6 +799,8 @@ export const PAGES = definePages([
     prompt: "Show a LinkCard for https://docs.copilotkit.ai titled 'CopilotKit docs' with a one-line description",
     prompts: ["Show a LinkCard for https://docs.copilotkit.ai titled 'CopilotKit docs' with a one-line description"],
     waitAfterPromptMs: 3000,
+    // The page's answer is the drawn component (an inline chat surface), with no chat text.
+    demo: { render: { selector: '[data-generative-ui-chat-surface]', timeoutMs: 90000, beatMs: 2500, isReply: true, required: "The agent never drew the component in the chat." } },
     timeouts: SLOW,
   },
   {
@@ -807,6 +817,8 @@ export const PAGES = definePages([
     prompt: "Answer 'What is CopilotKit?' in one sentence and add a Citation to https://docs.copilotkit.ai titled 'CopilotKit docs'",
     prompts: ["Answer 'What is CopilotKit?' in one sentence and add a Citation to https://docs.copilotkit.ai titled 'CopilotKit docs'"],
     waitAfterPromptMs: 3000,
+    // The page's answer is the drawn component (an inline chat surface), with no chat text.
+    demo: { render: { selector: '[data-generative-ui-chat-surface]', timeoutMs: 90000, beatMs: 2500, isReply: true, required: "The agent never drew the component in the chat." } },
     timeouts: SLOW,
   },
   {
@@ -823,6 +835,8 @@ export const PAGES = definePages([
     prompt: "Show a FollowUp with three follow-up questions about CopilotKit",
     prompts: ["Show a FollowUp with three follow-up questions about CopilotKit"],
     waitAfterPromptMs: 3000,
+    // The page's answer is the drawn component (an inline chat surface), with no chat text.
+    demo: { render: { selector: '[data-generative-ui-chat-surface]', timeoutMs: 90000, beatMs: 2500, isReply: true, required: "The agent never drew the component in the chat." } },
     timeouts: SLOW,
   },
   {
@@ -839,6 +853,8 @@ export const PAGES = definePages([
     prompt: "Show an EntityCard for the Eiffel Tower with a subtitle, a 4.7 rating and a 'Visit' action",
     prompts: ["Show an EntityCard for the Eiffel Tower with a subtitle, a 4.7 rating and a 'Visit' action"],
     waitAfterPromptMs: 3000,
+    // The page's answer is the drawn component (an inline chat surface), with no chat text.
+    demo: { render: { selector: '[data-generative-ui-chat-surface]', timeoutMs: 90000, beatMs: 2500, isReply: true, required: "The agent never drew the component in the chat." } },
     timeouts: SLOW,
   },
   {
@@ -855,6 +871,8 @@ export const PAGES = definePages([
     prompt: "Show an ImageGrid with 2 columns of these 4 images: https://picsum.photos/seed/a/400/300, https://picsum.photos/seed/b/400/300, https://picsum.photos/seed/c/400/300, https://picsum.photos/seed/d/400/300",
     prompts: ["Show an ImageGrid with 2 columns of these 4 images: https://picsum.photos/seed/a/400/300, https://picsum.photos/seed/b/400/300, https://picsum.photos/seed/c/400/300, https://picsum.photos/seed/d/400/300"],
     waitAfterPromptMs: 3000,
+    // The page's answer is the drawn component (an inline chat surface), with no chat text.
+    demo: { render: { selector: '[data-generative-ui-chat-surface]', timeoutMs: 90000, beatMs: 2500, isReply: true, required: "The agent never drew the component in the chat." } },
     timeouts: SLOW,
   },
 ]);
