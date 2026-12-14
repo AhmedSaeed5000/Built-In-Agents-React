@@ -447,6 +447,204 @@
       "clip": null
     },
     {
+      "id": "generative-ui-components-standard-catalog-pulse-indicator",
+      "label": "Standard catalog · PulseIndicator",
+      "kind": "guide",
+      "group": "Generative UI",
+      "child": true,
+      "docPath": "generative-ui/components/standard-catalog/pulse-indicator",
+      "reachable": "sidebar",
+      "reachableVia": "Sidebar: Generative UI › Declarative › Components and surfaces › Standard catalog › Feedback and overlay",
+      "status": "–",
+      "probed": false,
+      "findings": [],
+      "notes": [
+        "2026-12-14: added (Part 6 of the 59 component sub-pages). The page has no code (description, live preview, Props table): the agent is asked to draw PulseIndicator through the Standard catalog page's standardUI line. No .md export, so the drift check cannot read it."
+      ],
+      "links": [
+        {
+          "clip": null,
+          "loom": null
+        }
+      ]
+    },
+    {
+      "id": "generative-ui-components-standard-catalog-flashcard-flip",
+      "label": "Standard catalog · FlashcardFlip",
+      "kind": "guide",
+      "group": "Generative UI",
+      "child": true,
+      "docPath": "generative-ui/components/standard-catalog/flashcard-flip",
+      "reachable": "sidebar",
+      "reachableVia": "Sidebar: Generative UI › Declarative › Components and surfaces › Standard catalog › Feedback and overlay",
+      "status": "–",
+      "probed": false,
+      "findings": [],
+      "notes": [
+        "2026-12-14: added (Part 6 of the 59 component sub-pages). The page has no code (description, live preview, Props table): the agent is asked to draw FlashcardFlip through the Standard catalog page's standardUI line. No .md export, so the drift check cannot read it."
+      ],
+      "links": [
+        {
+          "clip": null,
+          "loom": null
+        }
+      ]
+    },
+    {
+      "id": "generative-ui-components-standard-catalog-popover",
+      "label": "Standard catalog · Popover",
+      "kind": "guide",
+      "group": "Generative UI",
+      "child": true,
+      "docPath": "generative-ui/components/standard-catalog/popover",
+      "reachable": "sidebar",
+      "reachableVia": "Sidebar: Generative UI › Declarative › Components and surfaces › Standard catalog › Feedback and overlay",
+      "status": "–",
+      "probed": false,
+      "findings": [],
+      "notes": [
+        "2026-12-14: added (Part 6 of the 59 component sub-pages). The page has no code (description, live preview, Props table): the agent is asked to draw Popover through the Standard catalog page's standardUI line. No .md export, so the drift check cannot read it."
+      ],
+      "links": [
+        {
+          "clip": null,
+          "loom": null
+        }
+      ]
+    },
+    {
+      "id": "generative-ui-components-standard-catalog-modal",
+      "label": "Standard catalog · Modal",
+      "kind": "guide",
+      "group": "Generative UI",
+      "child": true,
+      "docPath": "generative-ui/components/standard-catalog/modal",
+      "reachable": "sidebar",
+      "reachableVia": "Sidebar: Generative UI › Declarative › Components and surfaces › Standard catalog › Feedback and overlay",
+      "status": "–",
+      "probed": false,
+      "findings": [],
+      "notes": [
+        "2026-12-14: added (Part 6 of the 59 component sub-pages). The page has no code (description, live preview, Props table): the agent is asked to draw Modal through the Standard catalog page's standardUI line. No .md export, so the drift check cannot read it."
+      ],
+      "links": [
+        {
+          "clip": null,
+          "loom": null
+        }
+      ]
+    },
+    {
+      "id": "generative-ui-components-standard-catalog-link-card",
+      "label": "Standard catalog · LinkCard",
+      "kind": "guide",
+      "group": "Generative UI",
+      "child": true,
+      "docPath": "generative-ui/components/standard-catalog/link-card",
+      "reachable": "sidebar",
+      "reachableVia": "Sidebar: Generative UI › Declarative › Components and surfaces › Standard catalog › Composites",
+      "status": "–",
+      "probed": false,
+      "findings": [],
+      "notes": [
+        "2026-12-14: added (Part 6 of the 59 component sub-pages). The page has no code (description, live preview, Props table): the agent is asked to draw LinkCard through the Standard catalog page's standardUI line. No .md export, so the drift check cannot read it."
+      ],
+      "links": [
+        {
+          "clip": null,
+          "loom": null
+        }
+      ]
+    },
+    {
+      "id": "generative-ui-components-standard-catalog-citation",
+      "label": "Standard catalog · Citation",
+      "kind": "guide",
+      "group": "Generative UI",
+      "child": true,
+      "docPath": "generative-ui/components/standard-catalog/citation",
+      "reachable": "sidebar",
+      "reachableVia": "Sidebar: Generative UI › Declarative › Components and surfaces › Standard catalog › Composites",
+      "status": "–",
+      "probed": false,
+      "findings": [],
+      "notes": [
+        "2026-12-14: added (Part 6 of the 59 component sub-pages). The page has no code (description, live preview, Props table): the agent is asked to draw Citation through the Standard catalog page's standardUI line. No .md export, so the drift check cannot read it."
+      ],
+      "links": [
+        {
+          "clip": null,
+          "loom": null
+        }
+      ]
+    },
+    {
+      "id": "generative-ui-components-standard-catalog-follow-up",
+      "label": "Standard catalog · FollowUp",
+      "kind": "guide",
+      "group": "Generative UI",
+      "child": true,
+      "docPath": "generative-ui/components/standard-catalog/follow-up",
+      "reachable": "sidebar",
+      "reachableVia": "Sidebar: Generative UI › Declarative › Components and surfaces › Standard catalog › Composites",
+      "status": "–",
+      "probed": false,
+      "findings": [],
+      "notes": [
+        "2026-12-14: added (Part 6 of the 59 component sub-pages). The page has no code (description, live preview, Props table): the agent is asked to draw FollowUp through the Standard catalog page's standardUI line. No .md export, so the drift check cannot read it."
+      ],
+      "links": [
+        {
+          "clip": null,
+          "loom": null
+        }
+      ]
+    },
+    {
+      "id": "generative-ui-components-standard-catalog-entity-card",
+      "label": "Standard catalog · EntityCard",
+      "kind": "guide",
+      "group": "Generative UI",
+      "child": true,
+      "docPath": "generative-ui/components/standard-catalog/entity-card",
+      "reachable": "sidebar",
+      "reachableVia": "Sidebar: Generative UI › Declarative › Components and surfaces › Standard catalog › Composites",
+      "status": "–",
+      "probed": false,
+      "findings": [],
+      "notes": [
+        "2026-12-14: added (Part 6 of the 59 component sub-pages). The page has no code (description, live preview, Props table): the agent is asked to draw EntityCard through the Standard catalog page's standardUI line. No .md export, so the drift check cannot read it."
+      ],
+      "links": [
+        {
+          "clip": null,
+          "loom": null
+        }
+      ]
+    },
+    {
+      "id": "generative-ui-components-standard-catalog-image-grid",
+      "label": "Standard catalog · ImageGrid",
+      "kind": "guide",
+      "group": "Generative UI",
+      "child": true,
+      "docPath": "generative-ui/components/standard-catalog/image-grid",
+      "reachable": "sidebar",
+      "reachableVia": "Sidebar: Generative UI › Declarative › Components and surfaces › Standard catalog › Composites",
+      "status": "–",
+      "probed": false,
+      "findings": [],
+      "notes": [
+        "2026-12-14: added (Part 6 of the 59 component sub-pages). The page has no code (description, live preview, Props table): the agent is asked to draw ImageGrid through the Standard catalog page's standardUI line. No .md export, so the drift check cannot read it."
+      ],
+      "links": [
+        {
+          "clip": null,
+          "loom": null
+        }
+      ]
+    },
+    {
       "id": "generative-ui-components-state-and-actions",
       "label": "State and actions",
       "kind": "guide",

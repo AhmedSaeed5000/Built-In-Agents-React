@@ -32,7 +32,7 @@ const GROUPS = ["Layout", "Text", "Inputs", "Data", "Media", "Feedback and overl
 const THREAD = "harness-standard-catalog-gallery";
 
 /** Structural parts documented on their parent's page. */
-const PARENT: Record<string, string> = {
+export const PARENT: Record<string, string> = {
   GridItem: "Grid",
   FlowItem: "Flow",
   CarouselItem: "Carousel",
@@ -74,14 +74,16 @@ function operationsOf(sample: CatalogSample, surfaceId: string) {
 type Runtime = NonNullable<ReturnType<typeof useGenerativeUIRuntime>>;
 type IngestContent = Parameters<Runtime["manager"]["ingest"]>[2];
 
-function IngestSamples() {
+/** Ingests every sample, or only the indexes in `only` (one component sub-page). */
+export function IngestSamples({ only, thread = THREAD }: { only?: number[]; thread?: string } = {}) {
   const runtime = useGenerativeUIRuntime();
   useLayoutEffect(() => {
     if (!runtime) return;
-    runtime.manager.setActiveThread(THREAD);
+    runtime.manager.setActiveThread(thread);
     SAMPLES.forEach((sample, i) => {
+      if (only && !only.includes(i)) return;
       const surfaceId = surfaceIdOf(i);
-      runtime.manager.ingest(THREAD, undefined, {
+      runtime.manager.ingest(thread, undefined, {
         surfaceId,
         target: surfaceId,
         catalogId: standardUI.id,
@@ -90,11 +92,12 @@ function IngestSamples() {
         rejected: [],
       });
     });
-  }, [runtime]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- keyed by the index list, not the array identity
+  }, [runtime, only?.join(","), thread]);
   return null;
 }
 
-function SampleCard({ sample, index }: { sample: CatalogSample; index: number }) {
+export function SampleCard({ sample, index }: { sample: CatalogSample; index: number }) {
   const surfaceId = surfaceIdOf(index);
   return (
     <article
