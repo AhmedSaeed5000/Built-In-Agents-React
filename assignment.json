@@ -447,6 +447,187 @@
       "clip": null
     },
     {
+      "id": "generative-ui-components-standard-catalog-box",
+      "label": "Standard catalog · Box",
+      "kind": "guide",
+      "group": "Generative UI",
+      "child": true,
+      "docPath": "generative-ui/components/standard-catalog/box",
+      "reachable": "sidebar",
+      "reachableVia": "Sidebar: Generative UI › Declarative › Components and surfaces › Standard catalog › Layout",
+      "status": "✅",
+      "probed": true,
+      "findings": [],
+      "notes": [
+        "2026-12-14: added (Layout, 10 of the 59 component sub-pages). The page has no code (description, live preview, Props table): the agent is asked to draw Box through the Standard catalog page's standardUI line. No .md export, so the drift check cannot read it.",
+        "2026-12-14: local probe passes 2/2 on CopilotKit 1.92.0 (the agent draws the component inline in the chat)."
+      ],
+      "links": []
+    },
+    {
+      "id": "generative-ui-components-standard-catalog-column",
+      "label": "Standard catalog · Column",
+      "kind": "guide",
+      "group": "Generative UI",
+      "child": true,
+      "docPath": "generative-ui/components/standard-catalog/column",
+      "reachable": "sidebar",
+      "reachableVia": "Sidebar: Generative UI › Declarative › Components and surfaces › Standard catalog › Layout",
+      "status": "✅",
+      "probed": true,
+      "findings": [],
+      "notes": [
+        "2026-12-14: added (Layout, 10 of the 59 component sub-pages). The page has no code (description, live preview, Props table): the agent is asked to draw Column through the Standard catalog page's standardUI line. No .md export, so the drift check cannot read it.",
+        "2026-12-14: local probe passes 2/2 on CopilotKit 1.92.0 (the agent draws the component inline in the chat)."
+      ],
+      "links": []
+    },
+    {
+      "id": "generative-ui-components-standard-catalog-row",
+      "label": "Standard catalog · Row",
+      "kind": "guide",
+      "group": "Generative UI",
+      "child": true,
+      "docPath": "generative-ui/components/standard-catalog/row",
+      "reachable": "sidebar",
+      "reachableVia": "Sidebar: Generative UI › Declarative › Components and surfaces › Standard catalog › Layout",
+      "status": "✅",
+      "probed": true,
+      "findings": [],
+      "notes": [
+        "2026-12-14: added (Layout, 10 of the 59 component sub-pages). The page has no code (description, live preview, Props table): the agent is asked to draw Row through the Standard catalog page's standardUI line. No .md export, so the drift check cannot read it.",
+        "2026-12-14: local probe passes 2/2 on CopilotKit 1.92.0 (the agent draws the component inline in the chat)."
+      ],
+      "links": []
+    },
+    {
+      "id": "generative-ui-components-standard-catalog-grid",
+      "label": "Standard catalog · Grid",
+      "kind": "guide",
+      "group": "Generative UI",
+      "child": true,
+      "docPath": "generative-ui/components/standard-catalog/grid",
+      "reachable": "sidebar",
+      "reachableVia": "Sidebar: Generative UI › Declarative › Components and surfaces › Standard catalog › Layout",
+      "status": "✅",
+      "probed": true,
+      "findings": [],
+      "notes": [
+        "2026-12-14: added (Layout, 10 of the 59 component sub-pages). The page has no code (description, live preview, Props table): the agent is asked to draw Grid through the Standard catalog page's standardUI line. No .md export, so the drift check cannot read it.",
+        "2026-12-14: local probe passes 2/2 on CopilotKit 1.92.0 (the agent draws the component inline in the chat)."
+      ],
+      "links": []
+    },
+    {
+      "id": "generative-ui-components-standard-catalog-card",
+      "label": "Standard catalog · Card",
+      "kind": "guide",
+      "group": "Generative UI",
+      "child": true,
+      "docPath": "generative-ui/components/standard-catalog/card",
+      "reachable": "sidebar",
+      "reachableVia": "Sidebar: Generative UI › Declarative › Components and surfaces › Standard catalog › Layout",
+      "status": "✅",
+      "probed": true,
+      "findings": [],
+      "notes": [
+        "2026-12-14: added (Layout, 10 of the 59 component sub-pages). The page has no code (description, live preview, Props table): the agent is asked to draw Card through the Standard catalog page's standardUI line. No .md export, so the drift check cannot read it.",
+        "2026-12-14: local probe passes 2/2 on CopilotKit 1.92.0 (the agent draws the component inline in the chat)."
+      ],
+      "links": []
+    },
+    {
+      "id": "generative-ui-components-standard-catalog-flow",
+      "label": "Standard catalog · Flow",
+      "kind": "guide",
+      "group": "Generative UI",
+      "child": true,
+      "docPath": "generative-ui/components/standard-catalog/flow",
+      "reachable": "sidebar",
+      "reachableVia": "Sidebar: Generative UI › Declarative › Components and surfaces › Standard catalog › Layout",
+      "status": "✅",
+      "probed": true,
+      "findings": [],
+      "notes": [
+        "2026-12-14: added (Layout, 10 of the 59 component sub-pages). The page has no code (description, live preview, Props table): the agent is asked to draw Flow through the Standard catalog page's standardUI line. No .md export, so the drift check cannot read it.",
+        "2026-12-14: local probe passes 2/2 on CopilotKit 1.92.0 (the agent draws the component inline in the chat)."
+      ],
+      "links": []
+    },
+    {
+      "id": "generative-ui-components-standard-catalog-carousel",
+      "label": "Standard catalog · Carousel",
+      "kind": "guide",
+      "group": "Generative UI",
+      "child": true,
+      "docPath": "generative-ui/components/standard-catalog/carousel",
+      "reachable": "sidebar",
+      "reachableVia": "Sidebar: Generative UI › Declarative › Components and surfaces › Standard catalog › Layout",
+      "status": "✅",
+      "probed": true,
+      "findings": [],
+      "notes": [
+        "2026-12-14: added (Layout, 10 of the 59 component sub-pages). The page has no code (description, live preview, Props table): the agent is asked to draw Carousel through the Standard catalog page's standardUI line. No .md export, so the drift check cannot read it.",
+        "2026-12-14: doc Props vs installed standardUI: visibleItems and snapAlign are on the page and in the package schema (carouselSchema), but no renderer in react-core 1.92.0 reads them: setting either has no visible effect (CarouselItem/CarouselMediaItem hard-code scroll-snap-align start). Minor note; the carousel itself works.",
+        "2026-12-14: local probe passes 2/2 on CopilotKit 1.92.0 (the agent draws the component inline in the chat)."
+      ],
+      "links": []
+    },
+    {
+      "id": "generative-ui-components-standard-catalog-spacer",
+      "label": "Standard catalog · Spacer",
+      "kind": "guide",
+      "group": "Generative UI",
+      "child": true,
+      "docPath": "generative-ui/components/standard-catalog/spacer",
+      "reachable": "sidebar",
+      "reachableVia": "Sidebar: Generative UI › Declarative › Components and surfaces › Standard catalog › Layout",
+      "status": "✅",
+      "probed": true,
+      "findings": [],
+      "notes": [
+        "2026-12-14: added (Layout, 10 of the 59 component sub-pages). The page has no code (description, live preview, Props table): the agent is asked to draw Spacer through the Standard catalog page's standardUI line. No .md export, so the drift check cannot read it.",
+        "2026-12-14: local probe passes 2/2 on CopilotKit 1.92.0 (the agent draws the component inline in the chat)."
+      ],
+      "links": []
+    },
+    {
+      "id": "generative-ui-components-standard-catalog-divider",
+      "label": "Standard catalog · Divider",
+      "kind": "guide",
+      "group": "Generative UI",
+      "child": true,
+      "docPath": "generative-ui/components/standard-catalog/divider",
+      "reachable": "sidebar",
+      "reachableVia": "Sidebar: Generative UI › Declarative › Components and surfaces › Standard catalog › Layout",
+      "status": "✅",
+      "probed": true,
+      "findings": [],
+      "notes": [
+        "2026-12-14: added (Layout, 10 of the 59 component sub-pages). The page has no code (description, live preview, Props table): the agent is asked to draw Divider through the Standard catalog page's standardUI line. No .md export, so the drift check cannot read it.",
+        "2026-12-14: local probe passes 2/2 on CopilotKit 1.92.0 (the agent draws the component inline in the chat)."
+      ],
+      "links": []
+    },
+    {
+      "id": "generative-ui-components-standard-catalog-tabs",
+      "label": "Standard catalog · Tabs",
+      "kind": "guide",
+      "group": "Generative UI",
+      "child": true,
+      "docPath": "generative-ui/components/standard-catalog/tabs",
+      "reachable": "sidebar",
+      "reachableVia": "Sidebar: Generative UI › Declarative › Components and surfaces › Standard catalog › Layout",
+      "status": "✅",
+      "probed": true,
+      "findings": [],
+      "notes": [
+        "2026-12-14: added (Layout, 10 of the 59 component sub-pages). The page has no code (description, live preview, Props table): the agent is asked to draw Tabs through the Standard catalog page's standardUI line. No .md export, so the drift check cannot read it.",
+        "2026-12-14: local probe passes 2/2 on CopilotKit 1.92.0 (the agent draws the component inline in the chat)."
+      ],
+      "links": []
+    },
+    {
       "id": "generative-ui-components-standard-catalog-pulse-indicator",
       "label": "Standard catalog · PulseIndicator",
       "kind": "guide",

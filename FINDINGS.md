@@ -45,6 +45,8 @@ Stack: `@copilotkit/react-core` / `@copilotkit/runtime` / `@copilotkit/core` ^1.
 
 - [Prebuilt Components](https://docs.copilotkit.ai/prebuilt-components) now redirects to `prebuilt-components/chat` (2026-12-02), so that entry is retired (`reachable: none`) and covered by CopilotChat; harness code kept.
 
+- [Standard catalog › Carousel](https://docs.copilotkit.ai/generative-ui/components/standard-catalog/carousel): the Props table lists `visibleItems` and `snapAlign` (and the docs' own preview uses `visibleItems: 2`), but no renderer in `@copilotkit/react-core` 1.92.0 reads them, so setting either has no visible effect; slides always snap to start. The carousel itself works (2026-12-14).
+
 ## Build-only
 
 - Sample type errors kept verbatim (Slots implicit `any` / `data-testid`, `useDefaultRenderTool` `args`, `msg.content` as a React child, Programmatic Control tool-message lookup); `next.config.ts` sets `ignoreBuildErrors`.
